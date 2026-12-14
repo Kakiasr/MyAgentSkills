@@ -1,6 +1,0 @@
-interface:
-  display_name: "游戏拆解"
-  short_description: "调查限定机制并产出原作证据；整款游戏拆解须交回文档总入口"
-  default_prompt: "使用 $game-analysis 调查我指定的机制或证据问题，追踪实际实现与结算并记录覆盖、例外和未知；若请求是整款游戏拆解，将证据交回 $game-design-document，不能用分析摘要结束。"
-policy:
-  allow_implicit_invocation: true

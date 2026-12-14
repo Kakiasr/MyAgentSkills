@@ -1,8 +1,0 @@
-interface:
-  display_name: "游戏程序开发路由"
-  short_description: "在架构、玩法实现、Unity基础、工具和测试间路由"
-  default_prompt: "使用 $game-programming-development 判断当前程序需求的主责专项技能，并组织必要的跨技能交接。"
-  brand_color: "#6E4CCB"
-policy:
-  allow_implicit_invocation: true
-
