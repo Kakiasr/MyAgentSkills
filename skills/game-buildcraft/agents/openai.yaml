@@ -1,4 +1,4 @@
 interface:
-  display_name: "Game Buildcraft"
+  display_name: "构筑体验设计与评估"
   short_description: "从玩家自主创造解法出发，设计或评估构筑材料、流派与实战验证"
   default_prompt: "使用 $game-buildcraft，从挑战和可用零件出发，设计或评估两种不同解法，推演组装、实战、调整和验证。"
