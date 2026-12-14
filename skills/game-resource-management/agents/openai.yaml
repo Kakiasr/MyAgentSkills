@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Resource Management"
+  short_description: "按获取、分配、消耗、乐趣拆解资源，推演转化关系与管理深度"
+  default_prompt: "使用 $game-resource-management，按资源分列，分析获取、分配、消耗和乐趣，比较不同用法的后果并提出验证方案。"
